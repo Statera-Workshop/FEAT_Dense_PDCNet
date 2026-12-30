@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| PDC-Net | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.996 | 1 / 1 |
+| PDC-Net | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.996 | 3 / 3 |
 
 ## Method
 
@@ -29,6 +29,10 @@ Value: share of co-visible points with a flow error of at most 3 px.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `fm_pdcnet` | 0.996 | 0.044 | 0.244 | 7.816 -> 0.537 | pass |
+| 778 | `fm_pdcnet_s778` | 0.995 | 0.044 | 0.244 | 8.133 -> 0.550 | pass |
+| 779 | `fm_pdcnet_s779` | 0.993 | 0.044 | 0.244 | 8.063 -> 0.729 | pass |
+
+All 3 finished seeds: mean 0.995, range 0.993 - 0.996 (failed runs included).
 
 ![training loss](curve.png)
 
