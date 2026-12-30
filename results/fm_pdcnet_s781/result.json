@@ -1,0 +1,31 @@
+{
+  "model": "fm_pdcnet_s781",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "PCK_3px",
+  "value": 0.9943240284919739,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 21:38:18",
+  "extra": {
+    "params": 1458185,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 7.8,
+    "peak_vram_gb": 1.32,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 8.00854133963585,
+  "last10_loss": 0.6031730000674724,
+  "steps": 6000,
+  "gpu_h": 0.13,
+  "end": "2026-12-30 21:46:07"
+}
