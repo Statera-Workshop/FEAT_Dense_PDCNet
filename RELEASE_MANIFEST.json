@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_pdcnet_model.pth",
+      "run": "fm_pdcnet",
+      "sha256": "815db037a749d368261b6b3408e51ec18391df15828922bc62794cec91532e55",
+      "mb": 5.9
+    }
+  ]
+}
